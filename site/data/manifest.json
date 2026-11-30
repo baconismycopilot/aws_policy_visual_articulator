@@ -1,1 +1,1 @@
-{"generated_at":"2026-10-19T12:48:50+00:00","n_actions":22167,"n_services":456,"services_from_policygen_only":[],"services_from_sar_only":[],"source_etag":"\"51a07b6708123e0dd23fda365ca970db\""}
+{"generated_at":"2026-11-30T18:53:42+00:00","n_actions":23503,"n_services":470,"services_from_policygen_only":["aws-catalog","backup-external","credentialbroker","elasticfilesystem-endpoint","s3files-endpoint"],"services_from_sar_only":[],"source_etag":"\"7c6cf4b20ad14cb7c83c4e9e9cff5611\""}
